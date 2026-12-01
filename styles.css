@@ -9,3 +9,16 @@
 .main-grid[hidden],.stocks-panel[hidden],.quick-panel[hidden],.stats-grid[hidden]{display:none!important}
 #chartPanel{scroll-margin-top:14px;min-width:0}.chart-open-btn{border:1px solid #ff8a3d;background:#34271f;color:#ffb16e;border-radius:6px;padding:6px 9px;font-size:10px;font-weight:700}.chart-open-btn.chart-active{background:#ff8a3d;color:#18222b}.stocks-panel td:last-child{min-width:170px}.chart-panel{width:100%;min-width:0}.chart-wrap{width:100%}.chart-summary{flex-wrap:wrap}
 @media(max-width:620px){.chart-open-btn,.watch-btn,.trade-btn{padding:7px 8px}.stocks-panel td{padding:11px 10px}.stocks-panel th{padding:10px}.chart-panel .panel-head{gap:10px}}
+
+/* Clickable company names and adjustable chart dimensions */
+.stock-chart-name{display:block;text-align:left;padding:0;border:0;background:transparent;color:var(--text);cursor:pointer}
+.stock-chart-name strong{display:block;font:700 11px 'DM Sans',sans-serif}
+.stock-chart-name small{display:block;color:var(--orange);font-size:9px;margin-top:4px}
+.stock-chart-name:hover strong{text-decoration:underline;color:var(--orange)}
+.chart-size-controls{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:7px 12px;margin:10px 0 12px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:rgba(10,24,36,.55)}
+.chart-size-controls label{font-size:10px;color:var(--muted);font-weight:600}
+.chart-size-controls output{color:var(--orange);font-variant-numeric:tabular-nums;margin-left:5px}
+.chart-size-controls input[type=range]{width:100%;accent-color:var(--orange);cursor:ew-resize}
+#candlestickChart{height:340px;min-height:240px}
+#indicatorChart{height:125px;min-height:80px}
+@media(max-width:620px){.chart-size-controls{grid-template-columns:1fr;gap:5px}.chart-size-controls input[type=range]{margin-bottom:8px}}
