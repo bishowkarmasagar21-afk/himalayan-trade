@@ -1,0 +1,11 @@
+{
+  "name": "Himalayan Trade",
+  "short_name": "Himalayan",
+  "description": "Nepal stock market learning and virtual trading platform.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#081522",
+  "theme_color": "#081522",
+  "icons": []
+}
